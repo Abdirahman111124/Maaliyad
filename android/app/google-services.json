@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "581243169957",
+    "project_id": "auth-4c388",
+    "storage_bucket": "auth-4c388.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:581243169957:android:291f1d1e1fbadffd35f14c",
+        "android_client_info": {
+          "package_name": "com.abdirahman.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDLwM-wi9KRn_-RteHyb1DcVz0pHZZ3Aeg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
